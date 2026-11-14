@@ -1,7 +1,5 @@
 ![SPECTROM — ZX Spectrum games, tested and ready to play](docs/images/header-en.png)
 
-<h1><img src="docs/images/spectrom-title.png" alt="SPECTROM" height="32"></h1>
-
 **English** · [Español](README.es.md)
 
 SPECTROM is a ZX Spectrum 48K / 128K emulator that runs in your browser, with a small team of agents that build your game
