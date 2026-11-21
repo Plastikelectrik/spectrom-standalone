@@ -14,7 +14,7 @@ Es una única aplicación Node.js que se ejecuta en tu propio ordenador. Sin cue
 `data/`. ¿Quieres jugar con amigos? La [pestaña 🌐 ONLINE](#multijugador-online-opcional), opcional, se conecta a SPECTROM ONLINE
 solo cuando pulsas CONNECT.
 
-Versión **1.2.1** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md) · [![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
+Versión **1.2.1** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md) · [![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
 
 ## Índice
 
@@ -465,10 +465,10 @@ SPECTROM es software libre y gratuito, y la página pública no tiene anuncios. 
 de tu Spectrum, puedes invitarme a un café: cada donativo ayuda a pagar el servidor de SPECTROM ONLINE y a seguir mejorando
 las dos versiones.
 
-[![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
+[![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
 
-- [3 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=3) · [5 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=5) · [10 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=10) · [otra cantidad](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
-- Cuenta de PayPal: **plastikelectrik@gmail.com**
+- [3 €](https://paypal.me/plastikelectrik/3EUR) · [5 €](https://paypal.me/plastikelectrik/5EUR) · [10 €](https://paypal.me/plastikelectrik/10EUR) · [otra cantidad](https://paypal.me/plastikelectrik)
+- PayPal.Me: **[paypal.me/plastikelectrik](https://paypal.me/plastikelectrik)**
 
 SPECTROM sigue siendo gratis para todos, dones o no. ¡Gracias!
 

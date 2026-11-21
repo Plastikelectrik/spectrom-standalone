@@ -2,8 +2,8 @@
 
 ## Docs — 2026-11-21
 
-- **Support SPECTROM**: donations with PayPal in both READMEs, and the ♥ Sponsor button of the repository
-  (`.github/FUNDING.yml`). The READMEs also show the right version again (they said 1.1.0).
+- **Support SPECTROM**: donations with PayPal (https://paypal.me/plastikelectrik) in both READMEs, and the ♥ Sponsor button
+  of the repository (`.github/FUNDING.yml`). The READMEs also show the right version again (they said 1.1.0).
 
 ## 1.2.1 — 2026-11-14
 
