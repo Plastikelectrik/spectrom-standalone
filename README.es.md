@@ -14,7 +14,7 @@ Es una única aplicación Node.js que se ejecuta en tu propio ordenador. Sin cue
 `data/`. ¿Quieres jugar con amigos? La [pestaña 🌐 ONLINE](#multijugador-online-opcional), opcional, se conecta a SPECTROM ONLINE
 solo cuando pulsas CONNECT.
 
-Versión **1.1.0** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md)
+Versión **1.2.1** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md) · [![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
 
 ## Índice
 
@@ -26,7 +26,7 @@ Versión **1.1.0** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGE
 - [En segundo plano o al encender el ordenador](#en-segundo-plano-o-al-encender-el-ordenador) · [Docker](#docker) · [Otros dispositivos de tu red](#usarlo-desde-otros-dispositivos-de-tu-red)
 - [Multijugador online (opcional)](#multijugador-online-opcional)
 - [Ajustes](#ajustes) · [Carpeta de datos y copias](#carpeta-de-datos-y-copias-de-seguridad) · [Actualizar](#actualizar) · [Desinstalar](#desinstalar) · [Problemas y soluciones](#problemas-y-soluciones)
-- [Tests](#tests) · [El núcleo del emulador](#el-núcleo-del-emulador) · [Licencia](#licencia)
+- [Tests](#tests) · [El núcleo del emulador](#el-núcleo-del-emulador) · [Apoya SPECTROM](#apoya-spectrom) · [Licencia](#licencia)
 
 ## Solo juegos que se pueden distribuir
 
@@ -458,6 +458,19 @@ un viaje de ida y vuelta `.Z80` (guardar → cargar → máquina idéntica) en 4
 `public/jsspeccy/` es una compilación de JSSpeccy 3.2.0 con un pequeño parche (`dev/jsspeccy-3.2.0-spectrom.patch`):
 joystick Kempston, volumen, snapshots de la máquina entera para las ranuras y carga de archivos traídos por la página.
 `public/jsspeccy/SOURCE.txt` explica cómo recompilar los mismos archivos desde el código original.
+
+## Apoya SPECTROM
+
+SPECTROM es software libre y gratuito, y la página pública no tiene anuncios. Si te hace ilusión volver a jugar a los juegos
+de tu Spectrum, puedes invitarme a un café: cada donativo ayuda a pagar el servidor de SPECTROM ONLINE y a seguir mejorando
+las dos versiones.
+
+[![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
+
+- [3 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=3) · [5 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=5) · [10 €](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR&amount=10) · [otra cantidad](https://www.paypal.com/donate/?business=plastikelectrik%40gmail.com&item_name=SPECTROM&currency_code=EUR)
+- Cuenta de PayPal: **plastikelectrik@gmail.com**
+
+SPECTROM sigue siendo gratis para todos, dones o no. ¡Gracias!
 
 ## Licencia
 

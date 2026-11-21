@@ -1,5 +1,10 @@
 # Changelog
 
+## Docs — 2026-11-21
+
+- **Support SPECTROM**: donations with PayPal in both READMEs, and the ♥ Sponsor button of the repository
+  (`.github/FUNDING.yml`). The READMEs also show the right version again (they said 1.1.0).
+
 ## 1.2.1 — 2026-11-14
 
 - Saved games of 128K titles (Rainbow Islands, Target: Renegade…) no longer load frozen. Restoring a 128K snapshot wrote the 14
