@@ -47,6 +47,14 @@ for (const model of [48, 128]) {
 }
 const wk = fs.readFileSync(path.join(ROOT, 'public', 'jsspeccy', 'jsspeccy-worker.js'), 'utf8');
 check('restoring a 128K save writes the AY registers over the next frames (no core hang)', wk.includes('self.__ayq') && !wk.includes('for(let t=0;t<14;t++)o.writePort(65533,t)'));
+console.log('.Z80 version 1, uncompressed');
+const { parseZ80File } = await import('../src/jsspeccy/runtime/snapshot.js');
+const v1 = new Uint8Array(30 + 49152); v1[6] = 0x00; v1[7] = 0x80; v1[29] = 1;           // PC 0x8000, IM 1, not compressed
+for (let i = 0; i < 49152; i++) v1[30 + i] = (i * 7 + 3) & 255;
+const s1 = parseZ80File(v1.buffer);
+check('its memory starts right after the 30-byte header', s1.memoryPages[5][0] === v1[30] && s1.memoryPages[2][0] === v1[30 + 0x4000] && s1.memoryPages[0][0x3fff] === v1[30 + 49151]);
+const em = fs.readFileSync(path.join(ROOT, 'public', 'jsspeccy', 'jsspeccy.js'), 'utf8');
+check('the browser emulator has the same fix', em.includes('.slice()}function Dr('));
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(failed ? `\n${failed} test(s) FAILED` : '\nall tests passed');
 process.exit(failed ? 1 : 0);

@@ -3,7 +3,7 @@ import pako from 'pako';
 function extractMemoryBlock(data, fileOffset, isCompressed, unpackedLength) {
     if (!isCompressed) {
         /* uncompressed; extract a byte array directly from data */
-        return new Uint8Array(data, fileOffset, unpackedLength);
+        return new Uint8Array(data, fileOffset, unpackedLength).slice();   /* SPECTROM: own buffer (v1 pages use .buffer) */
     } else {
         /* compressed */
         const fileBytes = new Uint8Array(data, fileOffset);

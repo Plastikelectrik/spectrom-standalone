@@ -5,6 +5,12 @@
 - **Support SPECTROM**: donations with PayPal (https://paypal.me/plastikelectrik) in both READMEs, and the ♥ Sponsor button
   of the repository (`.github/FUNDING.yml`). The READMEs also show the right version again (they said 1.1.0).
 
+## 1.2.2 — 2026-11-29
+- Fix: an **uncompressed version-1 .Z80** snapshot was loaded 30 bytes off by JSSpeccy 3.2.0 (the memory pages were views of the
+  whole file buffer from offset 0, so they started in the 30-byte header) and the game crashed into the ROM. Fuse and other
+  emulators load those files. Fixed in the player (`public/jsspeccy/jsspeccy.js`) and in the agent's tester
+  (`src/jsspeccy/runtime/snapshot.js`); `dev/z80fix.py` applies the patch. Found with ZX DOOM. New self-test.
+
 ## 1.2.1 — 2026-11-14
 
 - Saved games of 128K titles (Rainbow Islands, Target: Renegade…) no longer load frozen. Restoring a 128K snapshot wrote the 14

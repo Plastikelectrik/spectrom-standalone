@@ -14,7 +14,7 @@ Es una única aplicación Node.js que se ejecuta en tu propio ordenador. Sin cue
 `data/`. ¿Quieres jugar con amigos? La [pestaña 🌐 ONLINE](#multijugador-online-opcional), opcional, se conecta a SPECTROM ONLINE
 solo cuando pulsas CONNECT.
 
-Versión **1.2.1** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md) · [![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
+Versión **1.2.2** · licencia **GPL-3.0-or-later** · ver [CHANGELOG.md](CHANGELOG.md) · [![Donar con PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
 
 ## Índice
 

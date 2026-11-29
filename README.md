@@ -12,7 +12,7 @@ It is a single Node.js app that runs on your own computer. There are no accounts
 `data/` folder. Want to play with friends? The optional [🌐 ONLINE tab](#online-multiplayer-optional) connects to SPECTROM ONLINE
 only when you press CONNECT.
 
-Version **1.2.1** · licence **GPL-3.0-or-later** · see [CHANGELOG.md](CHANGELOG.md) · [![Donate with PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
+Version **1.2.2** · licence **GPL-3.0-or-later** · see [CHANGELOG.md](CHANGELOG.md) · [![Donate with PayPal](https://img.shields.io/badge/PayPal-donate-ffc439?logo=paypal&logoColor=003087)](https://paypal.me/plastikelectrik)
 
 ## Contents
 
